@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/footerRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:padding="6dp"
+    android:paddingBottom="6dp"
+    android:elevation="8dp">
+
+<FrameLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="2dp"
+    android:paddingEnd="2dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="12dp"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="0dp"
+        android:background="@drawable/bg_home_bottom_bar"
+        android:elevation="10dp"
+        android:clipChildren="true"
+        android:clipToPadding="true"
+        android:clipToOutline="true">
+
+        <!-- HOME -->
+
+        <!-- HOME -->
+        <LinearLayout
+            android:id="@+id/homeNavItem"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageButton
+                android:id="@+id/homeBottom_test"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:src="@drawable/ic_nav_home"
+                android:tint="#405373"
+                android:scaleType="centerInside"
+                android:padding="9dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Home" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Home"
+                android:textColor="#405373"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+
+        <!-- JOB FILTER -->
+
+        <!-- JOB FILTER -->
+        <LinearLayout
+            android:id="@+id/jobFilterNavItem"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageButton
+                android:id="@+id/jobFilterBottom_test"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:src="@drawable/ic_nav_mainpage_filter"
+                android:tint="#405373"
+                android:scaleType="centerInside"
+                android:padding="9dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Job Filter" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Job Filter"
+                android:textColor="#405373"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+
+        <!-- ROADMAP -->
+
+        <!-- ROADMAP -->
+        <LinearLayout
+            android:id="@+id/roadmapNavItem"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageButton
+                android:id="@+id/routeMapBottom_test"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:src="@drawable/ic_nav_routemap"
+                android:tint="#405373"
+                android:scaleType="centerInside"
+                android:padding="9dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Roadmap" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Roadmap"
+                android:textColor="#405373"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+
+        <!-- AI INTERVIEW -->
+
+        <!-- AI INTERVIEW -->
+        <LinearLayout
+            android:id="@+id/interviewNavItem"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageButton
+                android:id="@+id/aiInterviewBottom_test"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:src="@drawable/ic_nav_interview"
+                android:tint="#405373"
+                android:scaleType="centerInside"
+                android:padding="9dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="AI Interview" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Interview"
+                android:textColor="#405373"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+
+        <!-- STORAGE -->
+
+        <!-- SAVED JOBS -->
+        <LinearLayout
+            android:id="@+id/savedNavItem"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageButton
+                android:id="@+id/recordBottom_test"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:src="@drawable/ic_nav_record"
+                android:tint="#405373"
+                android:scaleType="centerInside"
+                android:padding="9dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Saved Jobs" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Saved Jobs"
+                android:textColor="#405373"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</FrameLayout>
+
+
+
+</LinearLayout>

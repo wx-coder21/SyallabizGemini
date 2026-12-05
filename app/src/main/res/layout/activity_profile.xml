@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_profile"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <Button
+            android:id="@+id/backHomeButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back to home"
+            android:textAllCaps="false"
+            android:textColor="#10234B"
+            android:backgroundTint="#DFE9FF" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="My Profile"
+            android:textColor="#10234B"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/profileImage"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="24dp"
+            android:contentDescription="Profile picture"
+            android:src="@drawable/ic_home_avatar" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:text="Tap photo to change"
+            android:textColor="#10234B"
+            android:textSize="14sp" />
+
+        <!-- Full name -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:labelFor="@id/profileName"
+            android:text="Full name"
+            android:textColor="#10234B"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/profileName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:hint="Enter your full name"
+            android:inputType="textPersonName"
+            android:maxLength="128"
+            android:textColor="#10234B"
+            android:textColorHint="#526889"
+            android:backgroundTint="#526889" />
+
+        <!-- Email is read-only -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@id/profileEmail"
+            android:text="Email"
+            android:textColor="#10234B"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/profileEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:gravity="center_vertical"
+            android:text="Loading..."
+            android:textColor="#526889"
+            android:textSize="16sp" />
+
+        <!-- College -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@id/profileCollege"
+            android:text="College / University"
+            android:textColor="#10234B"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/profileCollege"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:hint="Enter your college or university"
+            android:inputType="textCapWords"
+            android:maxLength="1000"
+            android:textColor="#10234B"
+            android:textColorHint="#526889"
+            android:backgroundTint="#526889" />
+
+        <!-- Course -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@id/profileCourse"
+            android:text="Course"
+            android:textColor="#10234B"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/profileCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:hint="For example, Diploma in IT"
+            android:inputType="textCapWords"
+            android:maxLength="1000"
+            android:textColor="#10234B"
+            android:textColorHint="#526889"
+            android:backgroundTint="#526889" />
+
+        <!-- Skills -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@id/profileSkills"
+            android:text="Skills"
+            android:textColor="#10234B"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/profileSkills"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="80dp"
+            android:gravity="top|start"
+            android:hint="For example, Java, HTML, CSS"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLength="1000"
+            android:textColor="#10234B"
+            android:textColorHint="#526889"
+            android:backgroundTint="#526889" />
+
+        <!-- Certificates -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@id/profileCertificates"
+            android:text="Certificates"
+            android:textColor="#10234B"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/profileCertificates"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="80dp"
+            android:gravity="top|start"
+            android:hint="Enter your certifications"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLength="1000"
+            android:textColor="#10234B"
+            android:textColorHint="#526889"
+            android:backgroundTint="#526889" />
+
+        <!-- Career interests -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:labelFor="@id/profileCareerInterests"
+            android:text="Career interests"
+            android:textColor="#10234B"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/profileCareerInterests"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="80dp"
+            android:gravity="top|start"
+            android:hint="For example, Software Testing, IT Support"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLength="1000"
+            android:textColor="#10234B"
+            android:textColorHint="#526889"
+            android:backgroundTint="#526889" />
+
+        <Button
+            android:id="@+id/saveProfileButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Save profile"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#3455DB" />
+
+        <Button
+            android:id="@+id/logoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Log out"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#C62828" />
+
+    </LinearLayout>
+</ScrollView>

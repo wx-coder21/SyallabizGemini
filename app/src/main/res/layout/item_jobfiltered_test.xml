@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="3dp"
+    android:layout_marginEnd="3dp"
+    android:layout_marginTop="3dp"
+    android:layout_marginBottom="13dp"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/jobfiltered_card_test"
+    android:elevation="4dp">
+
+    <!-- Company and Job Title -->
+    <TextView
+        android:id="@+id/cardJobTitle"
+
+        android:drawableStart="@drawable/ic_nav_jobs"
+        android:drawableTint="#1672C9"
+        android:drawablePadding="10dp"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Company · Backend Developer"
+        android:textSize="17sp"
+        android:textColor="#10234F"
+        android:textStyle="bold"/>
+
+
+    <TextView
+        android:id="@+id/cardJobCompany"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Company"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#51617A" />
+
+
+
+
+    <!-- Keep ID for Java compatibility -->
+    <TextView
+        android:id="@+id/cardJobLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textSize="12sp"
+        android:textColor="#51617A" />
+
+
+    <!-- Job Description -->
+    <TextView
+        android:id="@+id/cardJobDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Job description..."
+        android:textSize="13sp"
+        android:textColor="#435575"
+        android:maxLines="3"
+        android:ellipsize="end"
+        android:lineSpacingExtra="3dp"/>
+
+    <TextView
+        android:id="@+id/cardJobAttribution"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="#685A9C"
+        android:textSize="11sp"
+        android:visibility="gone" />
+
+    <!-- Hidden: skills already appear at top -->
+    <com.google.android.flexbox.FlexboxLayout
+        android:id="@+id/cardKnownSkills"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/cardLearningHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="12dp"
+        android:background="@drawable/bg_tag_blue_soft"
+        android:text="Missing skills? Complete Roadmap practice to unlock them."
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#124A83"
+        android:visibility="gone" />
+
+    <!-- Three action buttons -->
+
+    <!-- Three action buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/cardSaveButton"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:background="@drawable/bg_job_action_white"
+            android:drawableStart="@drawable/ic_nav_record"
+            android:text="Save Job"
+            android:textSize="12sp"
+            android:drawablePadding="5dp"
+            android:textStyle="bold"
+            android:textColor="#263D62"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/cardInterviewButton"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:gravity="center"
+            android:background="@drawable/bg_job_action_white"
+            android:drawableStart="@drawable/ic_nav_interview"
+            android:text="Interview"
+            android:drawablePadding="5dp"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#263D62"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/cardRouteButton"
+            android:layout_width="0dp"
+            android:layout_height="46dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:gravity="center"
+            android:background="@drawable/bg_job_action_blue"
+            android:drawableStart="@drawable/ic_nav_routemap"
+            android:drawablePadding="5dp"
+            android:text="Roadmap"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#0759BE"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+
+</LinearLayout>
+

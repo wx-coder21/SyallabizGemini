@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "186089883949",
+    "project_id": "computingproject-284dc",
+    "storage_bucket": "computingproject-284dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186089883949:android:c0af7ee55f1aad77396ba4",
+        "android_client_info": {
+          "package_name": "com.example.jobready"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwAQ7ztQ42Sxq4VE8AEilwpNcyJA_cwBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186089883949:android:f97c6b6f373efccf396ba4",
+        "android_client_info": {
+          "package_name": "com.example.syallabizgemini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwAQ7ztQ42Sxq4VE8AEilwpNcyJA_cwBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

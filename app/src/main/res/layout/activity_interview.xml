@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/findjob_background">
+
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+
+        <!-- AI Interview Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="20dp">
+
+            <!-- Left: Title and Description -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="20dp">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="AI Interview"
+                            android:textSize="23sp"
+                            android:textStyle="bold"
+                            android:textColor="#10234F" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="Practice for your selected job."
+                            android:textSize="13sp"
+                            android:textColor="#51617A" />
+
+                        <Button
+                            android:id="@+id/interviewHistoryButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="View history"
+                            android:textAllCaps="false"
+                            android:textColor="#10234F"
+                            android:backgroundTint="#DFE9FF" />
+
+                    </LinearLayout>
+
+                    <FrameLayout
+                        android:layout_width="96dp"
+                        android:layout_height="96dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/bg_roadmap_flag_circle">
+
+                        <ImageView
+                            android:layout_width="76dp"
+                            android:layout_height="76dp"
+                            android:layout_gravity="center"
+                            android:src="@drawable/ic_interview_header_blue"
+                            android:contentDescription="@null" />
+
+                    </FrameLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+
+        </LinearLayout>
+
+        <!-- Selected Job Banner - as Roadmap -->
+        <TextView
+            android:id="@+id/interviewJobPicker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_job_action_white"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="52dp"
+            android:paddingStart="16dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="14dp"
+            android:text="Choose Saved Job  ▼"
+            android:textColor="#145EA9"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/interviewEmptyHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Please select a saved job to start interview."
+            android:textColor="#000044"
+            android:textSize="13sp" />
+
+
+        <ScrollView
+            android:id="@+id/interviewSavedJobScroll"
+            android:layout_width="match_parent"
+            android:layout_height="170dp"
+            android:layout_marginTop="6dp"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:id="@+id/interviewSavedJobDropdown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="4dp"/>
+
+        </ScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Interview Rounds"
+                android:textColor="#000044"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/interviewRoundCount"
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:text="Round 1 of 3"
+                android:textColor="#004454"
+                android:textSize="12sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/interviewRounds"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal"/>
+
+        <TextView
+            android:id="@+id/interviewStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Select a saved job to begin"
+            android:textColor="#004455"
+            android:textSize="13sp"/>
+
+        <ScrollView
+            android:id="@+id/interviewChatScroll"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="9dp"
+            android:background="@drawable/jobfiltered_card_test"
+            android:padding="12dp"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:id="@+id/interviewMessages"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+        </ScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/interviewAnswer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minHeight="52dp"
+                android:maxLines="3"
+                android:padding="12dp"
+                android:hint="Type your answer..."
+                android:background="@drawable/bg_job_action_white"
+                android:textColor="#10234F"
+                android:textColorHint="#8898AD"
+                android:inputType="textMultiLine"
+                android:enabled="false"/>
+
+            <Button
+                android:id="@+id/interviewSend"
+                android:layout_width="90dp"
+                android:layout_height="52dp"
+                android:layout_marginStart="8dp"
+                android:text="Start"
+                android:background="@drawable/bg_interview_panel"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#FF783E"/>
+        </LinearLayout>
+
+    </LinearLayout>
+    
+    <include layout="@layout/footer_test"/>
+</LinearLayout>

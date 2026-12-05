@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/findjob_background">
+
+    <!-- Saved Jobs content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="12dp">
+
+        <!-- Title -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Saved Jobs"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#21194E"/>
+
+            <ImageButton
+                android:id="@+id/savedFilterButton"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:padding="10dp"
+                android:src="@drawable/ic_req_filter"
+                android:tint="#C94B13"
+                android:background="@android:color/transparent"
+                android:contentDescription="Sort saved jobs"/>
+
+        </LinearLayout>
+
+        <!-- Search -->
+        <EditText
+            android:id="@+id/savedSearchInput"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_req_card"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:hint="Search saved jobs"
+            android:textColor="#21194E"
+            android:textColorHint="#746991"
+            android:textSize="15sp"
+            android:inputType="text"
+            android:singleLine="true"
+            android:drawableEnd="@android:drawable/ic_menu_search"
+            android:drawableTint="#5E36BF"/>
+
+        <!-- Results count -->
+        <TextView
+            android:id="@+id/savedJobsCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp"
+            android:text="0 saved jobs"
+            android:textSize="13sp"
+            android:textColor="#514174"/>
+
+        <!-- Job Cards -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/savedJobsRecyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:paddingTop="4dp"
+                android:paddingBottom="16dp"
+                android:clipToPadding="false"
+                android:scrollbars="vertical"/>
+
+            <!-- Empty state -->
+            <TextView
+                android:id="@+id/savedJobsEmptyState"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:padding="24dp"
+                android:gravity="center"
+                android:text="No saved jobs yet."
+                android:textColor="#625596"
+                android:textSize="15sp"
+                android:visibility="gone"/>
+        </FrameLayout>
+    </LinearLayout>
+
+    <include layout="@layout/footer_test" />
+
+</LinearLayout>

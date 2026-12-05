@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_req_screen_optional">
+
+    <include layout="@layout/header_test" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/practiceBack"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight = "1"
+                android:text="Back"
+                android:textColor="#3974B9"
+                android:textSize="22sp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/practiceCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#3974B9"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/practiceSectionTitle"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:text="Section Practice"
+            android:drawableStart="@drawable/ic_sp_skill"
+            android:drawablePadding="10dp"
+            android:textColor="#10234F"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/practiceLevel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Preparing question..."
+            android:textColor="#3974B9"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="12dp"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/practiceQuestion"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="105dp"
+                    android:padding="16dp"
+                    android:gravity="center_vertical"
+                    android:text="Generating question..."
+                    android:background="@drawable/bg_sp_question_light"
+                    android:textColor="#10234F"
+                    android:drawableStart="@drawable/ic_sp_question"
+                    android:drawablePadding="10dp"
+                    android:elevation="2dp"
+                    android:textSize="17sp" />
+
+                <EditText
+                    android:id="@+id/practiceAnswer"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/bg_job_action_white"
+                    android:gravity="top|start"
+                    android:padding="20dp"
+                    android:hint="Write your answer here..."
+                    android:textColor="#10234F"
+                    android:textColorHint="#8898AD"
+                    android:textSize="18sp"
+                    android:inputType="textMultiLine"/>
+
+                <TextView
+                    android:id="@+id/practiceFeedback"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:padding="16dp"
+
+                    android:background="@drawable/bg_sp_feedback_light"
+                    android:textColor="#10234F"
+                    android:drawableTop="@drawable/ic_sp_feedback"
+                    android:drawablePadding="10dp"
+
+                    android:textSize="15sp"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/practiceStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Preparing..."
+                    android:textSize="13sp"
+                    android:textColor="#536782" />
+            </LinearLayout>
+
+        </ScrollView>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_margin="10dp">
+
+        <Button
+            android:id="@+id/practicePrevious"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:text="Previous"
+            android:layout_marginEnd="12dp"
+            android:textAllCaps="false"
+            android:textColor="#355577"
+            android:background="@drawable/bg_job_action_white"
+            android:backgroundTint="@null"/>
+
+        <Button
+            android:id="@+id/practiceNext"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="Next"
+            android:textAllCaps="false"
+            android:textColor="#0759BE"
+            android:background="@drawable/bg_job_action_blue"
+            android:backgroundTint="@null"/>
+
+
+    </LinearLayout>
+
+    <include layout="@layout/footer_test" />
+</LinearLayout>

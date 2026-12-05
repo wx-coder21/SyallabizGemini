@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_req_screen_optional">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="18dp">
+
+        <!-- Header -->
+
+        <!-- Syallabiz Brand Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/jobFilteredBack"
+                android:layout_width="43dp"
+                android:layout_height="48dp"
+                android:gravity="center"
+                android:text="☰"
+                android:textSize="25sp"
+                android:textColor="#10234F"
+                android:contentDescription="Open menu"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="Syallabiz"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#10234F" />
+
+            <ImageButton
+                android:id="@+id/jobFilteredFilterIcon"
+                android:layout_width="42dp"
+                android:layout_height="44dp"
+                android:padding="10dp"
+                android:src="@drawable/ic_req_filter"
+                android:tint="#1672C9"
+                android:background="@android:color/transparent"
+                android:contentDescription="Filter options" />
+
+        </LinearLayout>
+
+        <!-- Job Filtered Title and Illustration -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Job Filtered"
+                    android:textSize="27sp"
+                    android:textStyle="bold"
+                    android:textColor="#10234F" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="Jobs matched to your profile."
+                    android:textSize="13sp"
+                    android:textColor="#51617A" />
+
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="92dp"
+                android:layout_height="92dp"
+                android:padding="17dp"
+                android:src="@drawable/req_job"
+                android:tint="#1672C9"
+                android:background="@drawable/bg_tag_blue_soft"
+                android:scaleType="fitCenter"
+                android:contentDescription="@null" />
+
+        </LinearLayout>
+
+        <!-- Combined Profile Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="vertical"
+            android:padding="14dp"
+            android:background="@drawable/jobfiltered_card_test"
+            android:elevation="3dp">
+
+            <!-- Target Job -->
+            <LinearLayout
+                android:id="@+id/jobFilteredSavedSelector"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:padding="10dp"
+                    android:src="@drawable/req_job"
+                    android:tint="#1672C9"
+                    android:background="@drawable/bg_tag_blue_soft"
+                    android:contentDescription="@null" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Target Job"
+                        android:textSize="12sp"
+                        android:textColor="#51617A" />
+
+                    <TextView
+                        android:id="@+id/jobFilteredSelectedJob"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:text="Select Job"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#10234F"
+                        android:maxLines="2" />
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_req_chevron"
+                    android:contentDescription="@null" />
+
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:background="#D8E7F5" />
+
+            <!-- Your Skills -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="46dp"
+                    android:layout_height="46dp"
+                    android:padding="10dp"
+                    android:src="@drawable/req_skills"
+                    android:tint="#1672C9"
+                    android:background="@drawable/bg_tag_blue_soft"
+                    android:contentDescription="@null" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Your Skills"
+                        android:textSize="12sp"
+                        android:textColor="#51617A" />
+
+                    <com.google.android.flexbox.FlexboxLayout
+                        android:id="@+id/jobFilteredSkillTags"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp" />
+
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Tag Legend -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="@drawable/jobfiltered_card_test">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tag Legend:"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="#10234F" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="7dp"
+                android:gravity="center"
+                android:padding="7dp"
+                android:text="Blue = You have"
+                android:textSize="11sp"
+                android:textColor="#0759BE"
+                android:background="@drawable/bg_tag_blue_soft" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="7dp"
+                android:gravity="center"
+                android:padding="7dp"
+                android:text="Gray = To learn"
+                android:textSize="11sp"
+                android:textColor="#666E7C"
+                android:background="@drawable/bg_tag_grey_soft" />
+
+        </LinearLayout>
+
+        <!-- Search status -->
+        <TextView
+            android:id="@+id/jobFilteredStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="9dp"
+            android:text="Searching jobs..."
+            android:textColor="#5D5972"
+            android:textSize="13sp"/>
+
+
+
+        <!-- Dynamic job cards -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/jobFilteredRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingBottom="18dp"
+            android:scrollbars="vertical"/>
+
+    </LinearLayout>
+
+    <!-- Fixed footer -->
+    <include layout="@layout/footer_test"/>
+
+</LinearLayout>
